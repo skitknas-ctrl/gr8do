@@ -10,7 +10,9 @@ Pyzzla-appen (`P:\_proj\pyzzla.com\_annat\app`). Svara Dick på svenska. Komment
 - Byggs av GitHub Actions (samma uppsättning som Vaktpost/SpringTrain/Kalejdo/Pyzzla): test-APK vid varje push, rullande
   release `0.1.0-test.<n>`, Play-AAB via `workflow_dispatch` eller `v*`-tagg med secrets `RELEASE_KEYSTORE_*`.
   Ingen SDK lokalt på laptopen (kontrollerat 2026-12-03).
-- Repo: `skitknas-ctrl/gr8do-app` (privat).
+- Repo: `skitknas-ctrl/gr8do` (publikt sedan 2026-12-03, som Dicks övriga appar). Senaste testbygge utan inloggning:
+  `https://github.com/skitknas-ctrl/gr8do/releases/latest/download/gr8do-debug.apk`. En kopia läggs för hand på
+  `gr8eam.com/apk/gr8do.apk`.
 
 ## Så hänger det ihop
 
