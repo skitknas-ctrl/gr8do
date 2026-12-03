@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- samma färger som webbsidan (gr8do/index.html) i ljust läge -->
+    <color name="background">#F3F5F8</color>
+    <color name="bar">#FFFFFF</color>
+    <color name="text">#1D2430</color>
+    <color name="text_weak">#667085</color>
+    <color name="accent">#1C7ED6</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="ic_launcher_background">#1C7ED6</color>
+</resources>

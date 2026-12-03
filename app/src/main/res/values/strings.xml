@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gr8Do</string>
+    <string name="offline_title">No connection</string>
+    <string name="offline_text">Gr8Do needs the internet. Check your connection and try again.</string>
+    <string name="offline_retry">Try again</string>
+</resources>

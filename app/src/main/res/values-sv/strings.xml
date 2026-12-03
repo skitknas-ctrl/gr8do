@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="offline_title">Ingen anslutning</string>
+    <string name="offline_text">Gr8Do behöver internet. Kontrollera anslutningen och försök igen.</string>
+    <string name="offline_retry">Försök igen</string>
+</resources>
